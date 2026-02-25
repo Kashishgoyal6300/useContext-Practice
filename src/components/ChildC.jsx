@@ -1,15 +1,13 @@
 // ChildC.js
-import React, { useContext } from 'react';
-import { UserContext } from '../App';
+import React from 'react';
 
 const ChildC = () => {
-  const user = useContext(UserContext);
-
+  
   return (
     <div>
-      {user.name}
+
     </div>
-  );
+  )
 };
 
 export default ChildC;
